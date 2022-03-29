@@ -10,7 +10,7 @@ A la hora de empezar a trabajar en Mosqito pueden surgir una serie de dudas o er
 
 ## Problemas con la versión de python. 
 
-Al descargar el repositotio de Mosqito e intentar ejecutar algunas funciones puede que te salgan errores a la hora de ejecutarlo con python te es un problema de la versión de python 
+Al descargar el repositotio de Mosqito e intentar instalarlo o ejecutar algunas funciones puede que te salgan errores de python. Por ejemplo puede
  
 ## apartados
 
