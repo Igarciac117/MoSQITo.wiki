@@ -8,7 +8,7 @@ A la hora de empezar a trabajar en Mosqito pueden surgir una serie de dudas o er
 [cualquier](https://github.com/Igarciac117/MoSQITo/wiki/Problems-very-much#cualquier)  
 
 
-## Problemas con la versión de python. 
+## Problemas con python. 
 
 Al descargar el repositotio de Mosqito e intentar instalarlo o ejecutar algunas funciones puede que te salgan errores de paquetes de python. Este error puede deberse a dos situaciones:
 
