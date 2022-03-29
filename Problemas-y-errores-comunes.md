@@ -12,7 +12,12 @@ A la hora de empezar a trabajar en Mosqito pueden surgir una serie de dudas o er
 
 Al descargar el repositotio de Mosqito e intentar instalarlo o ejecutar algunas funciones puede que te salgan errores de paquetes de python. Este error puede deberse a dos situaciones:
 
-# 1.1 Versión de python
+   1.1 Tienes varias versiones de python en el equipo.
+   1.2 La versión de python es incorrecta.
+
+1.1 Tienes varias versiones de python en el equipo.
+
+Puede ocurrir que 
 
 ##jaja
  
