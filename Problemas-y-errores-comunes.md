@@ -15,7 +15,7 @@ Al descargar el repositotio de Mosqito e intentar instalarlo o ejecutar algunas 
    1.1 Tienes varias versiones de python en el equipo.
    1.2 La versión de python es incorrecta.
 
-1.1 Tienes varias versiones de python en el equipo.
+### 1.1 Tienes varias versiones de python en el equipo.
 
 Puede ocurrir que 
 
