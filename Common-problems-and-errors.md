@@ -42,7 +42,7 @@ Img_2
 img_3
 
 
-3. Install the python version you want.
+3. INSTALL THE PYTHON VERSION YOU WANT.
 
 Now that there is no trace of python on the computer, all you have to do is download the version of python that you want.
 
