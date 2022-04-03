@@ -3,7 +3,11 @@ When starting to work on Mosqito, a series of doubts or errors may appear that y
 
 [1. Problems with python](https://github.com/Igarciac117/MoSQITo/wiki/Problemas-y-errores-comunes#problemas-con-python)  
 
-[1.1. Versión de python](https://github.com/Igarciac117/MoSQITo/wiki/Problems-very-much#apartados)  
+[1.1 Versión de python](https://github.com/Igarciac117/MoSQITo/wiki/Problems-very-much#apartados)
+
+[1.2 The python version is wrong](https://github.com/Igarciac117/MoSQITo/wiki/Problems-very-much#apartados)
+
+[1.3 The system properties path is wrong](https://github.com/Igarciac117/MoSQITo/wiki/Problems-very-much#apartados)
 
 [cualquier](https://github.com/Igarciac117/MoSQITo/wiki/Problems-very-much#cualquier)  
 
@@ -38,6 +42,7 @@ Clarification!!! => You need to download Anaconda in order to participate in MoS
 
 In this case it is also important to uninstall all of them from the computer. to do that you must go into configuration >>> applications. Then you just need to find and uninstall everything related to python.
 
+img_4
 Img_2
 img_3
 
@@ -58,6 +63,41 @@ Watch out! not all versions of python work with the MoSQITo repository. You may 
 Our advice is once again to use the version of python provided by Anaconda.
 
 ### 1.3 The system properties path is wrong. 
+
+If you have a version of python on your computer and the .py programs don't run, you may have the wrong system configuration path. 
+
+1. REACH THE SYSTEM PATH 
+
+You must look in the windows magnifying glass for the configuration. Within the configuration you must select system. Then you must go to the "About" section and on the right side of the screen you will find the advanced system configuration option. 
+
+img_4
+img_2
+img_5
+
+The system properties window will appear. You must select the option "environment variables..." in the "advanced options" tab. Here we find the system path options.
+
+img_6
+img_7
+
+2. CHECK THAT EVERYTHING IS OK
+
+If you select the path option in the system variables, a new window will open. In this window the path of where the version of python and its scripts should appear.
+
+Clarification!!! => In the example images it will be shown how it should look if we use the python that Anaconda has. You will see the path where Anaconda is and the path where the Anaconda scripts are.
+
+Img_8
+
+If you are using Anaconda (for the python version of Anaconda or any other function) you should also check if you have all these paths set in your user variables. 
+
+Img_9
+
+You should check that the two windows have their corresponding paths. If they already have them, this is not your problem. If a path is missing, we explain how to solve it in step 3.
+
+3. PUT THE MISSING PATHS
+
+You need to go to where you have the python version (In this case the Anaconda because in the example we use the Anaconda pythn) and start copying the paths that you need and copy them in their corresponding slot.
+
+img_10
 
 
 
