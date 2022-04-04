@@ -12,7 +12,7 @@ When starting to work on Mosqito, a series of doubts or errors may appear that y
 [cualquier](https://github.com/Igarciac117/MoSQITo/wiki/Problems-very-much#cualquier)  
 
 
-## 1. Problems with python. 
+# 1. Problems with python. 
 
 When downloading the Mosquito repository and trying to install or run some features you may get python package errors. This error can be caused by two situations: 
 
@@ -22,7 +22,7 @@ When downloading the Mosquito repository and trying to install or run some featu
 
    1.3 The system properties path is wrong.
 
-### 1.1 You have multiple versions of python on your computer.
+## 1.1 You have multiple versions of python on your computer.
 
 It may happen that there is more than one different version of python on the computer. To fix this situation we recommend following these steps. 
 
@@ -56,13 +56,13 @@ Tip!!! => You are going to install Anaconda in order to participate in the MoSQI
 If you already had Anaconda installed it is better to uninstall it as well (step 2) and reinstall it. If you did not have it installed, you would only have to install it and you would have finished. 
 
 
-### 1.2 The python version is wrong.
+## 1.2 The python version is wrong.
 
 Watch out! not all versions of python work with the MoSQITo repository. You may think when starting the project that the highest version of python has to be the best. The problem is that some versions are so high that the repository is not made for such high versions. More is not always better.
 
 Our advice is once again to use the version of python provided by Anaconda.
 
-### 1.3 The system properties path is wrong. 
+## 1.3 The system properties path is wrong. 
 
 If you have a version of python on your computer and the .py programs don't run, you may have the wrong system configuration path. 
 
