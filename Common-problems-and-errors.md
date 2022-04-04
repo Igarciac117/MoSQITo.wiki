@@ -9,7 +9,7 @@ When starting to work on Mosqito, a series of doubts or errors may appear that y
 
 [1.3 The system properties path is wrong](https://github.com/Igarciac117/MoSQITo/wiki/Problems-very-much#apartados)
 
-[cualquier](https://github.com/Igarciac117/MoSQITo/wiki/Problems-very-much#cualquier)  
+[2. Problems with the MoSQITo repository](https://github.com/Igarciac117/MoSQITo/wiki/Problems-very-much#cualquier)  
 
 
 # 1. Problems with python. 
@@ -21,6 +21,10 @@ When downloading the Mosquito repository and trying to install or run some featu
    1.2 The python version is wrong.
 
    1.3 The system properties path is wrong.
+
+Here we leave the command with which it is verified if the equipment detects the version of python correctly.
+
+img_11
 
 ## 1.1 You have multiple versions of python on your computer.
 
@@ -100,8 +104,17 @@ You need to go to where you have the python version (In this case the Anaconda b
 img_10
 
 
+# 2. Problems with the MoSQITo repository.
 
+Here are common problems you may have with the repository when working with it locally. 
 
+## 2.1 The "pull" of the MoSQITo repository does not work.
+
+At some point in the project you will make your own programs and these will use other functions implemented in MoSQITo. When the repository changes you must pull it and use the new version.
+
+Suddenly you realize that although the repository has changed, when executing the programs, they continue to give the same result as if nothing had changed. This may be because with so many things on your mind, you forgot to install the new version on your computer.
+
+Image 1
 
 
 
