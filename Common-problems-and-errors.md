@@ -11,7 +11,11 @@ When starting to work on Mosqito, a series of doubts or errors may appear that y
 
 [2. Problems with the MoSQITo repository](https://github.com/Igarciac117/MoSQITo/wiki/Problems-very-much#cualquier)
 
-[2.1 The "pull" of the MoSQITo repository does not work]() 
+[2.1 The "pull" of the MoSQITo repository does not work]()
+
+[3. Problems with the code]()
+
+[3.1 Problem reading .wav files on Windows]()
 
 
 # 1. Problems with python. 
