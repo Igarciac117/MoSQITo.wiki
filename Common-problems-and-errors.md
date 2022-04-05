@@ -9,7 +9,9 @@ When starting to work on Mosqito, a series of doubts or errors may appear that y
 
 [1.3 The system properties path is wrong](https://github.com/Igarciac117/MoSQITo/wiki/Problems-very-much#apartados)
 
-[2. Problems with the MoSQITo repository](https://github.com/Igarciac117/MoSQITo/wiki/Problems-very-much#cualquier)  
+[2. Problems with the MoSQITo repository](https://github.com/Igarciac117/MoSQITo/wiki/Problems-very-much#cualquier)
+
+[2.1 The "pull" of the MoSQITo repository does not work]() 
 
 
 # 1. Problems with python. 
@@ -116,17 +118,19 @@ Suddenly you realize that although the repository has changed, when executing th
 
 Image 1
 
+Remember, when you do a "pull" you must also install the new version of MoSQITo on the computer, otherwise you will be using the old version.
 
 
-##jaja
- 
-## apartados
-  python y las rutas del ordenador
+# 3. Problems with the code.
 
-  tienes que instalar la nueva version del Mosquito que has pull 
-  
-  lo de leer los archivos en windows "r"
+These are specific problems that you may have when programming.
 
+## 3.1 Problem reading .wav files on Windows.
 
-## cualquier
+When opening .wav files, you will surely put the path of where it is located and it may give you a problem when reading it. The error can occur because some character + backslashes combinations on Windows are sometimes executed as commands, not strings. This may be because you did not put the path in this way => r"/path".
+
+img_1
+
+In Python, strings prefixed with r or R , such as r'...' and r"..." , are called raw strings and treat backslashes \ as literal characters. Raw strings are useful when handling strings that use a lot of backslashes, such as Windows paths and regular expression patterns.
+
 
