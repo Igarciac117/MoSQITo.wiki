@@ -1,3 +1,13 @@
+
+# Listas ordenadas
+
+Estos son los puntos a seguir:
+
+1. Leer la documentación
+2. Practicar
+3. Practicar más
+4. Y seguir practicando más y más
+
 When starting to work on Mosqito, a series of doubts or errors may appear that you won't know how to solve immediately. In this manual we will try to expose some of the most common errors or problems that you can find and how to solve them. 
 
 
