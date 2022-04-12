@@ -1,42 +1,32 @@
+IMAGEN INICIO
 
-# Listas ordenadas
-
-Estos son los puntos a seguir:
-
-1. Leer la documentación
-2. Practicar
-3. Practicar más
-4. Y seguir practicando más y más
+# Welcome to Common problems and errors of MOSQITO
 
 When starting to work on Mosqito, a series of doubts or errors may appear that you won't know how to solve immediately. In this manual we will try to expose some of the most common errors or problems that you can find and how to solve them. 
 
 
-[1. Problems with python](https://github.com/Igarciac117/MoSQITo/wiki/Common-problems-and-errors#1-problems-with-python)  
+[1. Problems with python](https://github.com/Igarciac117/MoSQITo/wiki/Common-problems-and-errors#1-problems-with-python)
 
-[1.1 Versión de python](https://github.com/Igarciac117/MoSQITo/wiki/Common-problems-and-errors#11-you-have-multiple-versions-of-python-on-your-computer)
+> [1.1 Versión de python](https://github.com/Igarciac117/MoSQITo/wiki/Common-problems-and-errors#11-you-have-multiple-versions-of-python-on-your-computer)
 
-[1.2 The python version is wrong](https://github.com/Igarciac117/MoSQITo/wiki/Common-problems-and-errors#12-the-python-version-is-wrong)
+> [1.2 The python version is wrong](https://github.com/Igarciac117/MoSQITo/wiki/Common-problems-and-errors#12-the-python-version-is-wrong)
 
-[1.3 The system properties path is wrong](https://github.com/Igarciac117/MoSQITo/wiki/Common-problems-and-errors#13-the-system-properties-path-is-wrong)
+> [1.3 The system properties path is wrong](https://github.com/Igarciac117/MoSQITo/wiki/Common-problems-and-errors#13-the-system-properties-path-is-wrong)
+
 
 [2. Problems with the MoSQITo repository](https://github.com/Igarciac117/MoSQITo/wiki/Common-problems-and-errors#2-problems-with-the-mosqito-repository)
 
-[2.1 The "pull" of the MoSQITo repository does not work](https://github.com/Igarciac117/MoSQITo/wiki/Common-problems-and-errors#21-the-pull-of-the-mosqito-repository-does-not-work)
+> [2.1 The "pull" of the MoSQITo repository does not work](https://github.com/Igarciac117/MoSQITo/wiki/Common-problems-and-errors#21-the-pull-of-the-mosqito-repository-does-not-work)
+
 
 [3. Problems with the code](https://github.com/Igarciac117/MoSQITo/wiki/Common-problems-and-errors#3-problems-with-the-code)
 
-[3.1 Problem reading .wav files on Windows](https://github.com/Igarciac117/MoSQITo/wiki/Common-problems-and-errors#31-problem-reading-wav-files-on-windows)
+> [3.1 Problem reading .wav files on Windows](https://github.com/Igarciac117/MoSQITo/wiki/Common-problems-and-errors#31-problem-reading-wav-files-on-windows)
 
 
 # 1. Problems with python. 
 
-When downloading the Mosquito repository and trying to install or run some features you may get python package errors. This error can be caused by two situations: 
-
-   1.1 You have multiple versions of python on your computer.
-
-   1.2 The python version is wrong.
-
-   1.3 The system properties path is wrong.
+When downloading the Mosquito repository and trying to install or run some features you may get python package errors. This error can be caused by these situations:
 
 Here we leave the command with which it is verified if the equipment detects the version of python correctly.
 
