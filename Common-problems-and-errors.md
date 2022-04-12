@@ -7,7 +7,7 @@ When starting to work on Mosqito, a series of doubts or errors may appear that y
 
 [1. Problems with python](https://github.com/Igarciac117/MoSQITo/wiki/Common-problems-and-errors#1-problems-with-python)
 
-> [1.1 Versión de python](https://github.com/Igarciac117/MoSQITo/wiki/Common-problems-and-errors#11-you-have-multiple-versions-of-python-on-your-computer)
+> [1.1 You have multiple versions of python on your computer](https://github.com/Igarciac117/MoSQITo/wiki/Common-problems-and-errors#11-you-have-multiple-versions-of-python-on-your-computer)
 
 > [1.2 The python version is wrong](https://github.com/Igarciac117/MoSQITo/wiki/Common-problems-and-errors#12-the-python-version-is-wrong)
 
