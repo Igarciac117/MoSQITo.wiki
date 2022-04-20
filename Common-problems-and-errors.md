@@ -44,7 +44,7 @@ You can use windows magnifying glass to find all the python files on your comput
 
 If there are several versions go to step 2, if not look at the other problems that may be.
 
-![Figure 2:  Search for the word Python in the system](https://github.com/Igarciac117/MoSQITo/blob/master/wiki/img/problems_python/img_problems_python_2.png)
+![Figure 2:  Search for the word Python in the system](https://github.com/Igarciac117/MoSQITo/blob/master/wiki/img/problems_python/img_problems_python_12.png)
 
 Figure 2:  Search for the word Python in the system
 
@@ -108,8 +108,14 @@ Figure 8: In the "About" section select "Advanced system configuration"
 
 The system properties window will appear. You must select the option "environment variables..." in the "advanced options" tab. Here we find the system path options.
 
-img_6
-img_7
+![Figure 9: In the "Advanced options" section select "environment variables..."](https://github.com/Igarciac117/MoSQITo/blob/master/wiki/img/problems_python/img_problems_python_7.png)
+
+Figure 9: In the "Advanced options" section select "environment variables..."
+
+![Figure 10: System path options](https://github.com/Igarciac117/MoSQITo/blob/master/wiki/img/problems_python/img_problems_python_8.png)
+
+Figure 10: System path options
+
 
 2. CHECK THAT EVERYTHING IS OK
 
@@ -117,11 +123,18 @@ If you select the path option in the system variables, a new window will open. I
 
 Clarification!!! => In the example images it will be shown how it should look if we use the python that Anaconda has. You will see the path where Anaconda is and the path where the Anaconda scripts are.
 
-Img_8
+![Figure 11: Path option in "System variables"](https://github.com/Igarciac117/MoSQITo/blob/master/wiki/img/problems_python/img_problems_python_9.png)
+
+Figure 11: Path option in "System variables"
+
 
 If you are using Anaconda (for the python version of Anaconda or any other function) you should also check if you have all these paths set in your user variables. 
 
-Img_9
+![Figure 12: Path option in "User variables"](https://github.com/Igarciac117/MoSQITo/blob/master/wiki/img/problems_python/img_problems_python_10.png)
+
+Figure 12: Path option in "User variables"
+
+
 
 You should check that the two windows have their corresponding paths. If they already have them, this is not your problem. If a path is missing, we explain how to solve it in step 3.
 
@@ -129,7 +142,10 @@ You should check that the two windows have their corresponding paths. If they al
 
 You need to go to where you have the python version (In this case the Anaconda because in the example we use the Anaconda pythn) and start copying the paths that you need and paste them in their corresponding slot.
 
-img_10
+![Figure 13: Copy the paths](https://github.com/Igarciac117/MoSQITo/blob/master/wiki/img/problems_python/img_problems_python_11.png)
+
+Figure 13: Copy the paths
+
 
 
 # 2. Problems with the MoSQITo repository.
@@ -142,7 +158,10 @@ At some point in the project you will make your own programs and these will use 
 
 Suddenly you realize that although the repository has changed, when executing the programs, they continue to give the same result as if nothing had changed. This may be because with so many things on your mind, you forgot to install the new version on your computer.
 
-Image 1
+![Figure 14: Install the new version of MoSQITo](https://github.com/Igarciac117/MoSQITo/blob/master/wiki/img/problems_respository/img_problems_respository_1.png)
+
+Figure 14: Install the new version of MoSQITo
+
 
 Remember, when you do a "pull" you must also install the new version of MoSQITo on the computer, otherwise you will be using the old version.
 
@@ -155,7 +174,10 @@ These are specific problems that you may have when programming.
 
 When opening .wav files, you will surely put the path of where it is located and it may give you a problem when reading it. The error can occur because some character + backslashes combinations on Windows are sometimes executed as commands, not strings. This may be because you did not put the path in this way => r"/path".
 
-img_1
+![Figure 15: r"/path"](https://github.com/Igarciac117/MoSQITo/blob/master/wiki/img/problems_code/img_problems_code_1.png)
+
+Figure 15: r"/path"
+
 
 In Python, strings prefixed with r or R , such as r'...' and r"..." , are called raw strings and treat backslashes \ as literal characters. Raw strings are useful when handling strings that use a lot of backslashes, such as Windows paths and regular expression patterns.
 
