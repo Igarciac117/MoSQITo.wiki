@@ -30,18 +30,23 @@ When downloading the Mosquito repository and trying to install or run some featu
 
 Here we leave the command with which it is verified if the equipment detects the version of python correctly.
 
-img_11
+![Figure_1: Python version command](https://github.com/Igarciac117/MoSQITo/blob/master/wiki/img/problems_python/img_problems_python_1.png)
+
+Figure_1: Python version command
 
 ## 1.1 You have multiple versions of python on your computer.
 
 It may happen that there is more than one different version of python on the computer. To fix this situation we recommend following these steps. 
 
 1. LOOK ON THE COMPUTER TO CHECK IF THIS IS THE PROBLEM.
-im_Problems_with_python_1
 
 You can use windows magnifying glass to find all the python files on your computer. This way you can easily see if there are multiple versions.
 
-If there are several versions go to step 2, if not look at the other problems that may be. 
+If there are several versions go to step 2, if not look at the other problems that may be.
+
+![Figure 2:  Search for the word Python in the system](https://github.com/Igarciac117/MoSQITo/blob/master/wiki/img/problems_python/img_problems_python_2.png)
+
+Figure 2:  Search for the word Python in the system
 
 
 2. REMOVE ALL VERSIONS OF PYTHONS FROM THE COMPUTER.
@@ -52,9 +57,17 @@ Clarification!!! => You need to download Anaconda in order to participate in MoS
 
 In this case it is also important to uninstall all of them from the computer. to do that you must go into configuration >>> applications. Then you just need to find and uninstall everything related to python.
 
-img_4
-Img_2
-img_3
+![Figure 3:  Search for the word Configuration in the system](https://github.com/Igarciac117/MoSQITo/blob/master/wiki/img/problems_python/img_problems_python_2.png)
+
+Figure 3:  Search for the word Configuration in the system
+
+![Figure 4: Select "Applications"](https://github.com/Igarciac117/MoSQITo/blob/master/wiki/img/problems_python/img_problems_python_3.png)
+
+Figure 4: Select "Applications"
+
+![Figure 5: Screen to uninstall programs](https://github.com/Igarciac117/MoSQITo/blob/master/wiki/img/problems_python/img_problems_python_4.png)
+
+Figure 5: Screen to uninstall programs
 
 
 3. INSTALL THE PYTHON VERSION YOU WANT.
@@ -80,9 +93,18 @@ If you have a version of python on your computer and the .py programs don't run,
 
 You must look in the windows magnifying glass for the configuration. Within the configuration you must select system. Then you must go to the "About" section and on the right side of the screen you will find the advanced system configuration option. 
 
-img_4
-img_2
-img_5
+![Figure 6:  Search for the word Configuration in the system](https://github.com/Igarciac117/MoSQITo/blob/master/wiki/img/problems_python/img_problems_python_2.png)
+
+Figure 6:  Search for the word Configuration in the system
+
+![Figure 7: Select "System"](https://github.com/Igarciac117/MoSQITo/blob/master/wiki/img/problems_python/img_problems_python_5.png)
+
+Figure 7: Select "System"
+
+![Figure 8: In the "About" section select "Advanced system configuration"](https://github.com/Igarciac117/MoSQITo/blob/master/wiki/img/problems_python/img_problems_python_6.png)
+
+Figure 8: In the "About" section select "Advanced system configuration"
+
 
 The system properties window will appear. You must select the option "environment variables..." in the "advanced options" tab. Here we find the system path options.
 
@@ -105,7 +127,7 @@ You should check that the two windows have their corresponding paths. If they al
 
 3. PUT THE MISSING PATHS
 
-You need to go to where you have the python version (In this case the Anaconda because in the example we use the Anaconda pythn) and start copying the paths that you need and copy them in their corresponding slot.
+You need to go to where you have the python version (In this case the Anaconda because in the example we use the Anaconda pythn) and start copying the paths that you need and paste them in their corresponding slot.
 
 img_10
 
